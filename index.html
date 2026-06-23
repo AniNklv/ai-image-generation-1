@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Генериране на изображения с ИИ: принципи, инструменти и приложения</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav id="navbar">
+        <!-- Логото е премахнато по желание на потребителя -->
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Увод</a></li>
+            <li><a href="#principles">Понятия</a></li>
+            <li><a href="#tools">Инструменти</a></li>
+            <li><a href="#applications">Приложения</a></li>
+            <li><a href="#pros-cons">Предимства</a></li>
+            <li><a href="#conclusion">Заключение</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Section 1: Home -->
+        <section id="home" class="slide">
+            <div class="hero-content">
+                <h1 class="glitch" data-text="Генериране на изображения с ИИ">Генериране на изображения с ИИ</h1>
+                <h2>Принципи, инструменти и приложения</h2>
+                <p>Една революция в дигиталното изкуство и компютърното зрение, която трансформира начина, по който създаваме визуално съдържание – от обикновен текст до фотореалистични шедьоври за секунди.</p>
+                <a href="#principles" class="btn">Започни презентацията</a>
+            </div>
+            <div class="hero-bg" style="background-image: url('images/hero_bg_1782196081128.png');"></div>
+            <div class="overlay"></div>
+        </section>
+
+        <!-- Section 2: Principles -->
+        <section id="principles" class="slide">
+            <div class="content-wrapper">
+                <h2 class="section-title">Основни понятия и принципи</h2>
+                <div class="cards-container">
+                    <div class="glass-card">
+                        <h3>1. Векторно пространство и обучение</h3>
+                        <p>ИИ моделите (като CLIP) се обучават върху милиарди двойки <em>изображение-текст</em>. Те не запаметяват самите снимки, а откриват математически закономерности (вектори). Системата разбира, че думата "куче" има връзка с определени визуални характеристики (уши, козина, форма), позиционирайки ги близо в многоизмерно пространство.</p>
+                    </div>
+                    <div class="glass-card">
+                        <h3>2. Дифузионни модели (Diffusion Models)</h3>
+                        <p>Доминиращата технология днес. Процесът, наречен <em>Forward Diffusion</em>, постепенно добавя цифров "шум" към истинско изображение, докато то стане неразпознаваемо. След това невронната мрежа се учи на <em>Reverse Diffusion</em> – да премахва този шум. Когато въведете текст, моделът стартира от пълен шум и постепенно "изчиства" пикселите, направляван от текстовото ви описание, за да създаде изцяло нова картина.</p>
+                    </div>
+                    <div class="glass-card">
+                        <h3>3. GAN (Generative Adversarial Networks)</h3>
+                        <p>Архитектура, състояща се от две състезаващи се невронни мрежи. <strong>Генераторът</strong> се опитва да създаде фалшиво изображение, а <strong>Дискриминаторът</strong> се опитва да познае дали то е истинско или генерирано. Чрез този "двубой", генераторът става толкова добър, че започва да създава изключително реалистични кадри. Използва се често при Deepfake технологиите.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Tools -->
+        <section id="tools" class="slide">
+            <div class="content-wrapper">
+                <h2 class="section-title">Популярни инструменти днес</h2>
+                <div class="split-layout">
+                    <div class="text-content">
+                        <h3>Водещите платформи (Към 2026 г.)</h3>
+                        <ul class="feature-list">
+                            <li><strong>Midjourney:</strong> Еталон за кинематографично и артистично качество. Изключително детайлен модел, идеален за концептуално изкуство и фантастика.</li>
+                            <li><strong>DALL-E 3 (OpenAI):</strong> Известен със способността си да следва стриктно много сложни и дълги текстови инструкции. Интегриран директно в ChatGPT за лесна работа.</li>
+                            <li><strong>Stable Diffusion (v3.5+):</strong> Платформа с отворен код (Open Source). Позволява локално инсталиране на личен компютър, неограничена цензура и използване на персонализирани LoRA модели за запазване на консистентни лица или стилове.</li>
+                            <li><strong>Adobe Firefly:</strong> Фокусиран върху бизнеса. Обучен изцяло върху лицензирани изображения от Adobe Stock, което го прави безопасен за комерсиална употреба без риск от нарушаване на авторски права.</li>
+                            <li><strong>Ideogram:</strong> Специализиран в правилното изписване на текст (типография) върху самите генерирани изображения – нещо, което дълго време беше слабост на другите модели.</li>
+                        </ul>
+                    </div>
+                    <div class="image-gallery">
+                        <div class="img-wrapper">
+                            <img src="images/midjourney_example_1782196099058.png" alt="Midjourney пример">
+                            <span class="caption">Midjourney: Високо артистичен стил и детайлност</span>
+                        </div>
+                        <div class="img-wrapper">
+                            <img src="images/dalle_example_1782196113008.png" alt="DALL-E пример">
+                            <span class="caption">DALL-E: Креативност и следване на инструкции</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Applications -->
+        <section id="applications" class="slide">
+            <div class="content-wrapper">
+                <h2 class="section-title">Сфери на приложение</h2>
+                <div class="grid-layout">
+                    <div class="app-card">
+                        <div class="icon">📢</div>
+                        <h3>Маркетинг и реклама</h3>
+                        <p>Агенциите генерират стотици персонализирани банери и визии за социалните мрежи (A/B тестване) на базата на една концепция, спестявайки хиляди долари от традиционни фотосесии.</p>
+                    </div>
+                    <div class="app-card">
+                        <div class="icon">🎬</div>
+                        <h3>Гейминг и филмова индустрия</h3>
+                        <p>Инди разработчиците и големите студия създават бързи сторибордове, 2D текстури, спрайтове за игри и концептуални светове (Concept Art) много преди реалното им 3D моделиране.</p>
+                    </div>
+                    <div class="app-card">
+                        <div class="icon">🛍️</div>
+                        <h3>Електронна търговия</h3>
+                        <p>Автоматично генериране на професионални "lifestyle" фонове за продуктови снимки. Клиентите могат виртуално да пробват дрехи, генерирани върху различни типове фигури.</p>
+                    </div>
+                    <div class="app-card">
+                        <div class="icon">🏗️</div>
+                        <h3>Архитектура и дизайн</h3>
+                        <p>Бързо прототипиране на идеи. Интериорните дизайнери използват ИИ, за да визуализират преобзавеждане на празна стая само по една нейна снимка и текстово описание.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Pros & Cons -->
+        <section id="pros-cons" class="slide">
+            <div class="content-wrapper">
+                <h2 class="section-title">Предимства и ограничения</h2>
+                <div class="comparison-container">
+                    <div class="pros glass-card">
+                        <h3>✅ Предимства</h3>
+                        <ul>
+                            <li><strong>Невиждана скорост:</strong> Итерации, които преди отнемаха дни на екип от дизайнери, сега се случват за секунди.</li>
+                            <li><strong>Демократизиране на изкуството:</strong> Хора с блестящи идеи, но без технически умения за рисуване, вече могат да създават визуално съдържание.</li>
+                            <li><strong>Концептуален мост:</strong> Инструментът е перфектен за брейнсторминг – комбинира несъвместими концепции ("астронавт в стил Ван Гог"), вдъхновявайки истинските артисти.</li>
+                            <li><strong>Ефективност:</strong> Драстично намалява разходите за базови визуализации в стартъпи и малки бизнеси.</li>
+                        </ul>
+                    </div>
+                    <div class="cons glass-card">
+                        <h3>⚠️ Ограничения и етични проблеми</h3>
+                        <ul>
+                            <li><strong>Авторско право и IP:</strong> Моделите са обучени върху терабайти изображения от интернет, често без съгласието и без компенсация за оригиналните художници.</li>
+                            <li><strong>Халюцинации:</strong> ИИ не "разбира" физиката. Често генерира анатомични грешки (странни ръце), нелогични сенки или сливащи се обекти.</li>
+                            <li><strong>Deepfakes и дезинформация:</strong> Лесното генериране на фотореалистични снимки на политици и събития е сериозна заплаха за информационната сигурност.</li>
+                            <li><strong>Екологичен отпечатък:</strong> Обучението и самото генериране на изображения изискват огромна изчислителна мощ и енергия от дейта центровете.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Conclusion -->
+        <section id="conclusion" class="slide">
+            <div class="content-wrapper">
+                <h2 class="section-title">Заключение</h2>
+                <div class="conclusion-text glass-card">
+                    <p>Генерирането на изображения с изкуствен интелект не е просто преходен тренд, а фундаментална промяна в начина, по който компютрите "виждат" и създават. ИИ не заменя човешката креативност, а се превръща в "четка от ново поколение". </p>
+                    <p>Най-голямото предизвикателство пред нас като общество е не как да спрем технологията, а как да създадем етични регулации, които да защитават творците, докато отключват иновациите в бизнеса и науката.</p>
+                </div>
+                
+                <div class="sources mt-4">
+                    <h3>Използвани източници (Интернет ресурси)</h3>
+                    <ul style="text-align: left; max-width: 800px; margin: 1.5rem auto 0; font-size: 0.95rem; line-height: 1.8;">
+                        <li><strong>DigitalOcean:</strong> <a href="https://www.digitalocean.com/resources/articles/ai-image-generation" target="_blank" style="color: #4cc9f0;">"What is AI Image Generation? Principles and Mechanisms"</a> - Обяснение на векторните пространства и дифузионните модели.</li>
+                        <li><strong>Datacamp:</strong> <a href="https://www.datacamp.com/blog/best-ai-image-generators" target="_blank" style="color: #4cc9f0;">"The Best AI Image Generators in 2026"</a> - Сравнителен анализ на Midjourney, DALL-E, Ideogram и Stable Diffusion.</li>
+                        <li><strong>Coursera:</strong> <a href="https://www.coursera.org/articles/ai-image-generator" target="_blank" style="color: #4cc9f0;">"How Professionals Use AI Image Generation"</a> - Приложения на генеративния ИИ в електронната търговия и маркетинга.</li>
+                        <li><strong>Turing.com:</strong> <a href="https://www.turing.com/resources/generative-ai-challenges" target="_blank" style="color: #4cc9f0;">"Generative AI: Challenges, Bias, and Deepfakes"</a> - Статия, разглеждаща етичните предизвикателства и халюцинациите при ИИ.</li>
+                        <li><strong>arxiv.org (Cornell University):</strong> Rombach, R., et al. <a href="https://arxiv.org/abs/2112.10752" target="_blank" style="color: #4cc9f0;">"High-Resolution Image Synthesis with Latent Diffusion Models"</a> - Официалната научна публикация, стояща зад Stable Diffusion.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div class="progress-bar"></div>
+    <div class="presentation-controls">
+        <button id="prevBtn" title="Предишен слайд (Стрелка нагоре)">▲</button>
+        <button id="nextBtn" title="Следващ слайд (Стрелка надолу)">▼</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
